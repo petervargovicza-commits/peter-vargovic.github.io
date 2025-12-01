@@ -1,18 +1,31 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     // ----------------------------------------------------
-    // 1. DYNAMICKÁ HLAVIČKA NA SCROLL (HEADER)
+    // 1. DYNAMICKÁ HLAVIČKA NA SCROLL (HEADER) + SCROLL TO TOP
     // ----------------------------------------------------
     const topBar = document.getElementById('top-bar');
+    const scrollTopBtn = document.getElementById('scroll-top-btn');
     const scrollThreshold = 50; 
 
     window.addEventListener('scroll', () => {
         if (window.scrollY > scrollThreshold) {
-            // Skryje Top Bar a pridá menšiu medzeru navrchu
+            // Skryje Top Bar
             if (topBar) topBar.classList.add('hidden-on-scroll'); 
+            
+            // Zobrazí Scroll Top Button
+            if (scrollTopBtn) {
+                scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'scale-75');
+                scrollTopBtn.classList.add('opacity-100', 'scale-100');
+            }
         } else {
             // Zobrazí Top Bar
             if (topBar) topBar.classList.remove('hidden-on-scroll');
+
+            // Skryje Scroll Top Button
+            if (scrollTopBtn) {
+                scrollTopBtn.classList.add('opacity-0', 'pointer-events-none', 'scale-75');
+                scrollTopBtn.classList.remove('opacity-100', 'scale-100');
+            }
         }
     });
 
