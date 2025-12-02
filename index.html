@@ -6,6 +6,10 @@
     <title>Atelier | Modern Design</title>
     <meta name="description" content="A showcase of minimalist design and architecture.">
     
+    <!-- Preload LCP Image (Desktop & Mobile) -->
+    <link rel="preload" as="image" href="images/img5.webp" media="(min-width: 769px)">
+    <link rel="preload" as="image" href="images/img5-mobile.webp" media="(max-width: 768px)">
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,42 +98,72 @@
     <section class="relative w-full flex justify-center bg-background pt-36 pb-12 px-0 md:px-0">
         <div class="relative w-full max-w-[1600px] aspect-[1600/545] overflow-hidden md:rounded-sm shadow-2xl group bg-black">
             <!-- Slides -->
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('images/img5.png'); z-index: 1; opacity: 1;">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000" style="z-index: 1; opacity: 1;">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="images/img5-mobile.webp">
+                    <source media="(min-width: 769px)" srcset="images/img5.webp">
+                    <img src="images/img5.webp" alt="Serenity in Design" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+                </picture>
                 <div class="absolute inset-0 bg-black/30"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white z-10 pointer-events-none px-4">
                     <h1 class="text-2xl sm:text-4xl md:text-7xl font-serif mb-2 md:mb-4 drop-shadow-lg">Serenity in Design</h1>
                     <p class="text-xs sm:text-sm md:text-xl font-light tracking-wide max-w-[80%] md:max-w-xl mx-auto drop-shadow-md text-white/90">Crafting spaces that bring peace to the mind.</p>
                 </div>
             </div>
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('images/img6.png'); z-index: 0; opacity: 0;">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000" style="z-index: 0; opacity: 0;">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="images/img6-mobile.webp">
+                    <source media="(min-width: 769px)" srcset="images/img6.webp">
+                    <img src="images/img6.webp" alt="Fluid Architecture" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                </picture>
                 <div class="absolute inset-0 bg-black/30"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white z-10 pointer-events-none px-4">
                     <h1 class="text-2xl sm:text-4xl md:text-7xl font-serif mb-2 md:mb-4 drop-shadow-lg">Fluid Architecture</h1>
                     <p class="text-xs sm:text-sm md:text-xl font-light tracking-wide max-w-[80%] md:max-w-xl mx-auto drop-shadow-md text-white/90">Where form meets function in perfect harmony.</p>
                 </div>
             </div>
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('images/img1.png'); z-index: 0; opacity: 0;">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000" style="z-index: 0; opacity: 0;">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="images/img1-mobile.webp">
+                    <source media="(min-width: 769px)" srcset="images/img1.webp">
+                    <img src="images/img1.webp" alt="Modern Living" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                </picture>
                 <div class="absolute inset-0 bg-black/30"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white z-10 pointer-events-none px-4">
                     <h1 class="text-2xl sm:text-4xl md:text-7xl font-serif mb-2 md:mb-4 drop-shadow-lg">Modern Living</h1>
                     <p class="text-xs sm:text-sm md:text-xl font-light tracking-wide max-w-[80%] md:max-w-xl mx-auto drop-shadow-md text-white/90">Minimalist aesthetics for the contemporary soul.</p>
                 </div>
             </div>
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('images/img2.png'); z-index: 0; opacity: 0;">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000" style="z-index: 0; opacity: 0;">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="images/img2-mobile.webp">
+                    <source media="(min-width: 769px)" srcset="images/img2.webp">
+                    <img src="images/img2.webp" alt="Natural Textures" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                </picture>
                 <div class="absolute inset-0 bg-black/30"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white z-10 pointer-events-none px-4">
                     <h1 class="text-2xl sm:text-4xl md:text-7xl font-serif mb-2 md:mb-4 drop-shadow-lg">Natural Textures</h1>
                     <p class="text-xs sm:text-sm md:text-xl font-light tracking-wide max-w-[80%] md:max-w-xl mx-auto drop-shadow-md text-white/90">Connecting with nature through material and light.</p>
                 </div>
             </div>
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('images/img3.png'); z-index: 0; opacity: 0;">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000" style="z-index: 0; opacity: 0;">
+                 <picture>
+                    <source media="(max-width: 768px)" srcset="images/img3-mobile.webp">
+                    <source media="(min-width: 769px)" srcset="images/img3.webp">
+                    <img src="images/img3.webp" alt="Interior Calm" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                </picture>
                 <div class="absolute inset-0 bg-black/30"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white z-10 pointer-events-none px-4">
                     <h1 class="text-2xl sm:text-4xl md:text-7xl font-serif mb-2 md:mb-4 drop-shadow-lg">Interior Calm</h1>
                     <p class="text-xs sm:text-sm md:text-xl font-light tracking-wide max-w-[80%] md:max-w-xl mx-auto drop-shadow-md text-white/90">Designing sanctuaries for everyday life.</p>
                 </div>
             </div>
-            <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('images/img4.png'); z-index: 0; opacity: 0;">
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000" style="z-index: 0; opacity: 0;">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="images/img4-mobile.webp">
+                    <source media="(min-width: 769px)" srcset="images/img4.webp">
+                    <img src="images/img4.webp" alt="Artistic Details" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                </picture>
                 <div class="absolute inset-0 bg-black/30"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white z-10 pointer-events-none px-4">
                     <h1 class="text-2xl sm:text-4xl md:text-7xl font-serif mb-2 md:mb-4 drop-shadow-lg">Artistic Details</h1>
@@ -163,7 +197,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center mb-24">
                 <div class="relative reveal-left">
                     <div class="aspect-[4/5] overflow-hidden bg-muted border-4 border-white shadow-xl">
-                        <img src="images/img3.png" alt="Interior Design" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <img src="images/img3.webp" alt="Interior Design" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="absolute -bottom-8 -right-8 w-32 h-32 bg-primary/20 -z-10 rounded-full blur-2xl"></div>
                 </div>

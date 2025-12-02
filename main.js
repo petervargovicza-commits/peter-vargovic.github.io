@@ -291,8 +291,8 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const dummyImagePaths = [
-        'images/img1.png', 'images/img2.png', 'images/img3.png', 
-        'images/img4.png', 'images/img5.png', 'images/img6.png'
+        'images/img1.webp', 'images/img2.webp', 'images/img3.webp', 
+        'images/img4.webp', 'images/img5.webp', 'images/img6.webp'
     ];
 
     const texts = {
@@ -330,11 +330,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const imageIndex = indices[i % indices.length] - 1;
             const imagePath = dummyImagePaths[imageIndex % dummyImagePaths.length];
 
+            // Optimalizácia načítania: Prvé 4 obrázky (viditeľné na začiatku) EAGER, zvyšok LAZY
+            const loadingAttr = i < 4 ? 'eager' : 'lazy';
+
             const item = document.createElement('div');
             item.className = 'gallery-item reveal-bottom flex-shrink-0 w-[85vw] md:w-[499px] aspect-[499/293] relative overflow-hidden rounded-sm group shadow-md hover:shadow-xl transition-all duration-300 cursor-grab';
             
             item.innerHTML = `
-                <img src="${imagePath}" alt="Projekt ${i + 1}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500 pointer-events-none">
+                <img src="${imagePath}" alt="Projekt ${i + 1}" loading="${loadingAttr}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500 pointer-events-none">
                  <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
                 <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
                     <span class="text-white text-xs font-medium tracking-widest uppercase">
